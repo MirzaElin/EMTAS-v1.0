@@ -40,7 +40,7 @@ python EMTAS_v1.0.py
 
 ## License
 
-See `LICENSE` (MIT).
+Custom © 2025 Mirza Niaz Zaman Elin.
 
 ## Citation
 
